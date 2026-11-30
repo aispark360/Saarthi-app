@@ -1,0 +1,6 @@
+# Copy this file to local.properties (same folder) and fill in your values.
+# local.properties is git-ignored. Android Studio also adds sdk.dir to it automatically.
+SUPABASE_URL=https://YOUR-PROJECT-REF.supabase.co
+SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_PUBLIC_KEY
+# The WEB application OAuth client ID from Google Cloud (NOT the Android one)
+GOOGLE_WEB_CLIENT_ID=1234567890-xxxxxxxx.apps.googleusercontent.com

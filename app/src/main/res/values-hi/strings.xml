@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">बैरवा मैट्रिमोनी</string>
+
+    <string name="sign_in_headline">अपने समुदाय में जीवनसाथी खोजें</string>
+    <string name="sign_in_subtitle">हर प्रोफ़ाइल लाइव होने से पहले जाँची जाती है।</string>
+    <string name="continue_with_google">Google से जारी रखें</string>
+    <string name="terms_note">जारी रखकर आप हमारी सेवा की शर्तों और गोपनीयता नीति से सहमत होते हैं।</string>
+    <string name="error_no_account">इस डिवाइस पर कोई Google खाता नहीं मिला। सेटिंग्स में खाता जोड़कर फिर से प्रयास करें।</string>
+    <string name="error_network">सर्वर से कनेक्ट नहीं हो पा रहा। अपना इंटरनेट कनेक्शन जाँचें और फिर से प्रयास करें।</string>
+    <string name="error_config">इस बिल्ड के लिए Google साइन-इन सही ढंग से सेट नहीं है। कृपया सहायता से संपर्क करें।</string>
+    <string name="error_unknown">कुछ गड़बड़ हो गई। कृपया फिर से प्रयास करें।</string>
+
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="welcome_title">स्वागत है, %1$s</string>
+    <string name="welcome_body">%1$s के रूप में साइन इन किया। आपकी प्रोफ़ाइल बनाने की प्रक्रिया अगले चरण में शुरू होगी।</string>
+    <string name="under_review_title">आपकी प्रोफ़ाइल की समीक्षा हो रही है</string>
+    <string name="under_review_body">हर प्रोफ़ाइल लाइव होने से पहले हमारी टीम द्वारा जाँची जाती है। स्वीकृत होते ही हम आपको बता देंगे।</string>
+    <string name="home_placeholder_title">आप अंदर हैं!</string>
+    <string name="home_placeholder_body">होम फ़ीड यहाँ दिखाई देगी।</string>
+    <string name="profile_hidden_title">प्रोफ़ाइल उपलब्ध नहीं है</string>
+    <string name="profile_hidden_body">आपकी प्रोफ़ाइल अभी छिपी हुई है। कृपया सहायता से संपर्क करें।</string>
+    <string name="load_error_title">आपकी प्रोफ़ाइल लोड नहीं हो सकी</string>
+    <string name="retry">फिर से प्रयास करें</string>
+    <string name="sign_out">साइन आउट</string>
+</resources>
