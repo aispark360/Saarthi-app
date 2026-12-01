@@ -11,7 +11,9 @@ Google name + email we captured).
 ## 1. One-time setup
 
 ### A. Supabase
-1. Create a free project, then run `schema.sql` in the SQL Editor.
+1. Create a free project, then run `schema.sql` and then `seed_gotras.sql` in the SQL Editor.
+   (`seed_gotras.sql` is generated from `data/bairwa_gotras.json` by `python3 tools/gen_gotra_seed.py`;
+   edit the JSON, regenerate, and re-run - it upserts by id.)
 2. Settings > API: copy the **Project URL** and the **anon public** key.
 
 ### B. Google Cloud (console.cloud.google.com)
